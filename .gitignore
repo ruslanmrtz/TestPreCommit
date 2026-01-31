@@ -1,0 +1,27 @@
+# Зависимости
+node_modules/
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Временные файлы операционной системы
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Папки сборки (если будут)
+dist/
+build/
+coverage/
+
+# Переменные окружения
+.env
+.env.local
